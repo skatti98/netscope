@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "netscope summary",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/netscope/cli.py",
+      "console": "integratedTerminal",
+      "args": ["summary", "examples/sample_small.pcap"]
+    },
+    {
+      "name": "netscope top",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/netscope/cli.py",
+      "console": "integratedTerminal",
+      "args": ["top", "examples/sample_small.pcap", "--by", "ip-src", "--limit", "10"]
+    }
+  ]
+}

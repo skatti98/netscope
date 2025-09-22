@@ -1,0 +1,17 @@
+{
+  "python.defaultInterpreterPath": ".venv",
+  "python.testing.pytestEnabled": true,
+  "python.analysis.typeCheckingMode": "basic",
+  "editor.formatOnSave": true,
+  "python.formatting.provider": "black",
+  "ruff.enable": true,
+  "ruff.lint.enable": true,
+  "ruff.format.enable": false,
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/.venv": true
+  },
+  "terminal.integrated.env.linux": { "PYTHONUTF8": "1" },
+  "terminal.integrated.env.osx":   { "PYTHONUTF8": "1" },
+  "terminal.integrated.env.windows": { "PYTHONUTF8": "1" }
+}
